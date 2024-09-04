@@ -14,3 +14,6 @@ The Pieces class has 5 attributes:
 - piece (what piece the piece is)
 - code (short form name of the piece to be shown on screen)
 - state (for king: if it's being checked or its safe, for others: if it's alive or dead)
+
+# Preview Chess0,3.py
+Basic movement mechanics will be added
